@@ -1,0 +1,97 @@
+tool_page_id,tool_name,task,page_url,is_publisher_tool,device,tested_date,file_type,file_size_bytes,outcome,upload_trigger,destination_host,bytes_sent,bytes_basis,not_completed_reason,notes
+online-video-cutter,Online Video Cutter (123apps),trim video,https://online-video-cutter.com/,false,desktop_chrome,2026-12-18,mp4,11369677,full_file_sent,on_pick,s98.123apps.io,11392985,proxy_total,,
+online-video-cutter,Online Video Cutter (123apps),trim video,https://online-video-cutter.com/,false,emulated_iphone15,2026-12-18,mp4,11711192,full_file_sent,on_pick,s96.123apps.io,11738478,proxy_total,,
+mp3cut,MP3Cut (123apps),trim audio,https://mp3cut.net/,false,desktop_chrome,2026-12-18,wav,7935106,full_file_sent,on_pick,s84.123apps.io,7964744,proxy_total,,
+mp3cut,MP3Cut (123apps),trim audio,https://mp3cut.net/,false,emulated_iphone15,2026-12-18,wav,8055478,full_file_sent,on_pick,s84.123apps.io,8093982,proxy_total,,
+clideo,Clideo,trim video,https://clideo.com/cut-video,false,desktop_chrome,2026-12-18,mp4,11426408,full_file_sent,on_pick,cs53.clideo.com,11456286,proxy_total,,
+clideo,Clideo,trim video,https://clideo.com/cut-video,false,emulated_iphone15,2026-12-18,mp4,10179271,full_file_sent,on_pick,cs15.clideo.com,10206979,proxy_total,,
+audiotrimmer,AudioTrimmer,trim audio,https://audiotrimmer.com/,false,desktop_chrome,2026-12-18,wav,7275286,full_file_sent,on_pick,audiotrimmer.com,7301654,proxy_total,,
+audiotrimmer,AudioTrimmer,trim audio,https://audiotrimmer.com/,false,emulated_iphone15,2026-12-18,wav,7926190,full_file_sent,on_pick,audiotrimmer.com,7947085,proxy_total,,
+adobe-express,Adobe Express,trim video,https://www.adobe.com/express/feature/video/trim,false,desktop_chrome,2026-12-18,mp4,9677206,not_completed,,,,,The site denied access to the test browser,
+adobe-express,Adobe Express,trim video,https://www.adobe.com/express/feature/video/trim,false,emulated_iphone15,2026-12-18,mp4,11705929,full_file_sent,on_pick,aep-cs-blobstore-prod-jpn3-data.s3-ap-northeast-1.amazonaws.com,11733434,proxy_total,,
+freeconvert,FreeConvert,trim video,https://www.freeconvert.com/video-trimmer,false,desktop_chrome,2026-12-18,mp4,11427126,full_file_sent,on_click,s22-hzfi.freeconvert.com,11463663,proxy_total,,
+freeconvert,FreeConvert,trim video,https://www.freeconvert.com/video-trimmer,false,emulated_iphone15,2026-12-18,mp4,12203813,full_file_sent,on_click,s29-hzfi.freeconvert.com,12241314,proxy_total,,
+veed-cutter,VEED,trim video,https://www.veed.io/tools/video-cutter,false,desktop_chrome,2026-12-18,mp4,11173353,not_completed,,cdn-openedit.veed.io,15113,proxy_total,Sign-up required before processing,Not the file: the page still showed 0 bytes uploaded.
+veed-cutter,VEED,trim video,https://www.veed.io/tools/video-cutter,false,emulated_iphone15,2026-12-18,mp4,11703118,not_completed,,privacyportal-eu.onetrust.com,16254,proxy_total,Sign-up required before processing,A cookie consent service. The page still showed 0 bytes of the file uploaded.
+openreplay,OpenReplay,trim video,https://openreplay.com/tools/video-trimmer/,false,desktop_chrome,2026-12-18,mp4,12423614,no_upload_observed,,api.openreplay.com,26638,proxy_total,,The tool's own host. We did not check what was sent.
+openreplay,OpenReplay,trim video,https://openreplay.com/tools/video-trimmer/,false,emulated_iphone15,2026-12-18,mp4,12186671,no_upload_observed,,api.openreplay.com,28632,proxy_total,,The tool's own host. We did not check what was sent.
+vidshift,VidShift,trim video,https://vidshift.io/trim,false,desktop_chrome,2026-12-18,mp4,10758301,no_upload_observed,,,,,,
+vidshift,VidShift,trim video,https://vidshift.io/trim,false,emulated_iphone15,2026-12-18,mp4,10942020,no_upload_observed,,,,,,
+wave,Wave,trim audio,https://wave.co/tools/audio-cutter,false,desktop_chrome,2026-12-18,wav,8363094,no_upload_observed,,,,,,
+wave,Wave,trim audio,https://wave.co/tools/audio-cutter,false,emulated_iphone15,2026-12-18,wav,8635046,no_upload_observed,,,,,,
+nu-trim,NeverUpload,trim video,https://neverupload.ai/tools/video-trimmer,true,desktop_chrome,2026-12-18,mp4,11331806,no_upload_observed,,,,,,
+nu-trim,NeverUpload,trim video,https://neverupload.ai/tools/video-trimmer,true,emulated_iphone15,2026-12-18,mp4,10758008,no_upload_observed,,,,,,
+turboscribe,TurboScribe,transcribe audio,https://turboscribe.ai/l/free-audio-to-text-converter,false,desktop_chrome,2026-12-18,wav,8487926,not_completed,,,,,Human check,
+turboscribe,TurboScribe,transcribe audio,https://turboscribe.ai/l/free-audio-to-text-converter,false,emulated_iphone15,2026-12-18,wav,8220430,full_file_sent,on_pick,uploads-us-east.s3.us-east-005.backblazeb2.com,8235608,proxy_total,,
+happyscribe,Happy Scribe,transcribe audio,https://www.happyscribe.com/audio-to-text,false,desktop_chrome,2026-12-18,wav,8545882,not_completed,,,,,Human check,
+happyscribe,Happy Scribe,transcribe audio,https://www.happyscribe.com/audio-to-text,false,emulated_iphone15,2026-12-18,wav,8728670,full_file_sent,on_pick,r2.cloudflarestorage.com,8749820,proxy_total,,
+notta,Notta,transcribe audio,https://www.notta.ai/en/tools/english-speech-to-text,false,desktop_chrome,2026-12-18,wav,8291762,not_completed,,,,,Free transcription limit reached,
+notta,Notta,transcribe audio,https://www.notta.ai/en/tools/english-speech-to-text,false,emulated_iphone15,2026-12-18,wav,7868230,not_completed,,,,,Free transcription limit reached,
+wavespeed,WaveSpeed,transcribe audio,https://wavespeed.ai/free-tools/audio-to-text,false,desktop_chrome,2026-12-18,wav,8314054,no_upload_observed,,,,,,
+wavespeed,WaveSpeed,transcribe audio,https://wavespeed.ai/free-tools/audio-to-text,false,emulated_iphone15,2026-12-18,wav,7979686,no_upload_observed,,,,,,
+riverside,Riverside,generate subtitles,https://riverside.com/tools/subtitle-generator,false,desktop_chrome,2026-12-18,mp4,11843315,full_file_sent,on_click,transcription-vtt.rsidetools.com,11863801,proxy_total,,
+riverside,Riverside,generate subtitles,https://riverside.com/tools/subtitle-generator,false,emulated_iphone15,2026-12-18,mp4,11308851,full_file_sent,on_click,transcription-vtt.rsidetools.com,11328721,proxy_total,,
+elevenlabs,ElevenLabs,generate subtitles,https://elevenlabs.io/subtitle-generator,false,desktop_chrome,2026-12-18,mp4,11640442,full_file_sent,on_click,api.elevenlabs.io,11670195,proxy_total,,
+elevenlabs,ElevenLabs,generate subtitles,https://elevenlabs.io/subtitle-generator,false,emulated_iphone15,2026-12-18,mp4,11639817,full_file_sent,on_click,api.elevenlabs.io,11671206,proxy_total,,
+storrito,Storrito,generate subtitles,https://storrito.com/tools/subtitle-generator/,false,desktop_chrome,2026-12-18,mp4,11807831,no_upload_observed,,,,,,
+storrito,Storrito,generate subtitles,https://storrito.com/tools/subtitle-generator/,false,emulated_iphone15,2026-12-18,mp4,11487273,no_upload_observed,,,,,,
+vdocipher,VdoCipher,generate subtitles,https://www.vdocipher.com/tools/caption-generator/,false,desktop_chrome,2026-12-18,mp4,11253184,no_upload_observed,,,,,,
+vdocipher,VdoCipher,generate subtitles,https://www.vdocipher.com/tools/caption-generator/,false,emulated_iphone15,2026-12-18,mp4,10783753,no_upload_observed,,,,,,
+happyscribe-burn,Happy Scribe,burn subtitles into video,https://www.happyscribe.com/tools/hardcode-subtitles-video,false,desktop_chrome,2026-12-18,mp4,11723939,not_completed,,,,,Human check,
+happyscribe-burn,Happy Scribe,burn subtitles into video,https://www.happyscribe.com/tools/hardcode-subtitles-video,false,emulated_iphone15,2026-12-18,mp4,11404697,not_completed,,g.ezoic.net,131633,proxy_total,Sign-up page,"Ad traffic, sent before the sign-up page."
+cutfast,CutFast,burn subtitles into video,https://cutfa.st/features/subtitle-burner,false,desktop_chrome,2026-12-18,mp4,10915737,no_upload_observed,,f.clarity.ms,55158,proxy_total,,Traffic to a Microsoft Clarity analytics host. About 23 KB more went to a Google ads host.
+cutfast,CutFast,burn subtitles into video,https://cutfa.st/features/subtitle-burner,false,emulated_iphone15,2026-12-18,mp4,11058753,no_upload_observed,,e.clarity.ms,55001,proxy_total,,Traffic to a Microsoft Clarity analytics host. About 23 KB more went to a Google ads host.
+smallpdf,Smallpdf,redact PDF,https://smallpdf.com/redact-pdf,false,desktop_chrome,2026-12-18,pdf,975926,full_file_sent,on_pick,r2.cloudflarestorage.com,981275,proxy_total,,We stopped after the upload and did not finish a redaction.
+smallpdf,Smallpdf,redact PDF,https://smallpdf.com/redact-pdf,false,emulated_iphone15,2026-12-18,pdf,975872,full_file_sent,on_pick,r2.cloudflarestorage.com,981207,proxy_total,,We stopped after the upload and did not finish a redaction.
+pdf24-redact,PDF24,redact PDF,https://tools.pdf24.org/en/redact-pdf,false,desktop_chrome,2026-12-18,pdf,975918,full_file_sent,on_click,filetools41.pdf24.org,987273,proxy_total,,
+pdf24-redact,PDF24,redact PDF,https://tools.pdf24.org/en/redact-pdf,false,emulated_iphone15,2026-12-18,pdf,975538,full_file_sent,on_click,filetools12.pdf24.org,986378,proxy_total,,
+ilovepdf,iLovePDF,redact PDF,https://www.ilovepdf.com/redact-pdf,false,desktop_chrome,2026-12-18,pdf,976104,no_upload_observed,,,,,,
+ilovepdf,iLovePDF,redact PDF,https://www.ilovepdf.com/redact-pdf,false,emulated_iphone15,2026-12-18,pdf,975427,no_upload_observed,,,,,,
+xodo,Xodo,redact PDF,https://xodo.com/redact-pdf,false,desktop_chrome,2026-12-18,pdf,975833,no_upload_observed,,xodo.com,28750,proxy_total,,The tool's own host. We did not check what was sent. About 26 KB more went to a cookie consent service.
+xodo,Xodo,redact PDF,https://xodo.com/redact-pdf,false,emulated_iphone15,2026-12-18,pdf,975704,not_completed,,xodo.com,71868,proxy_total,We could not find the button that applies the redaction,The tool's own host. We did not check what was sent. About 23 KB more went to a cookie consent service.
+datablur,DataBlur,redact PDF,https://datablur.app/tools/redact-pdf,false,desktop_chrome,2026-12-18,pdf,975714,no_upload_observed,,,,,,
+datablur,DataBlur,redact PDF,https://datablur.app/tools/redact-pdf,false,emulated_iphone15,2026-12-18,pdf,976255,no_upload_observed,,,,,,
+nu-pdf,NeverUpload,redact PDF,https://neverupload.ai/tools/redact-pdf,true,desktop_chrome,2026-12-18,pdf,975928,no_upload_observed,,,,,,
+nu-pdf,NeverUpload,redact PDF,https://neverupload.ai/tools/redact-pdf,true,emulated_iphone15,2026-12-18,pdf,975750,no_upload_observed,,,,,,
+pdf24-meta,PDF24,remove PDF metadata,https://tools.pdf24.org/en/remove-pdf-metadata,false,desktop_chrome,2026-12-18,pdf,975567,full_file_sent,on_pick,filetools36.pdf24.org,978182,proxy_total,,
+pdf24-meta,PDF24,remove PDF metadata,https://tools.pdf24.org/en/remove-pdf-metadata,false,emulated_iphone15,2026-12-18,pdf,975844,full_file_sent,on_pick,filetools12.pdf24.org,978197,proxy_total,,
+sejda,Sejda,remove PDF metadata,https://www.sejda.com/edit-pdf-metadata,false,desktop_chrome,2026-12-18,pdf,975843,full_file_sent,on_pick,www.sejda.com,979766,proxy_total,,
+sejda,Sejda,remove PDF metadata,https://www.sejda.com/edit-pdf-metadata,false,emulated_iphone15,2026-12-18,pdf,975730,full_file_sent,on_pick,www.sejda.com,979382,proxy_total,,
+aspose,Aspose,remove PDF metadata,https://products.aspose.app/pdf/metadata,false,desktop_chrome,2026-12-18,pdf,975930,full_file_sent,on_click,api.products.aspose.app,979042,proxy_total,,
+aspose,Aspose,remove PDF metadata,https://products.aspose.app/pdf/metadata,false,emulated_iphone15,2026-12-18,pdf,975453,full_file_sent,on_click,api.products.aspose.app,978564,proxy_total,,
+wavespeed-pdf,WaveSpeed,remove PDF metadata,https://wavespeed.ai/free-tools/remove-metadata-from-pdf,false,desktop_chrome,2026-12-18,pdf,976178,no_upload_observed,,,,,,
+wavespeed-pdf,WaveSpeed,remove PDF metadata,https://wavespeed.ai/free-tools/remove-metadata-from-pdf,false,emulated_iphone15,2026-12-18,pdf,975863,no_upload_observed,,,,,,
+ipvoid-pdf,IPVoid,remove PDF metadata,https://www.ipvoid.com/pdf-exif-remover/,false,desktop_chrome,2026-12-18,pdf,976174,not_completed,,,,,The page returned 403 Forbidden,
+ipvoid-pdf,IPVoid,remove PDF metadata,https://www.ipvoid.com/pdf-exif-remover/,false,emulated_iphone15,2026-12-18,pdf,976187,no_upload_observed,,,,,,
+iloveimg,iLoveIMG,blur faces in photo,https://www.iloveimg.com/blur-face,false,desktop_chrome,2026-12-18,jpg,1276878,full_file_sent,on_pick,api9.iloveimg.com,1284453,proxy_total,,
+iloveimg,iLoveIMG,blur faces in photo,https://www.iloveimg.com/blur-face,false,emulated_iphone15,2026-12-18,jpg,1276720,full_file_sent,on_pick,api15.iloveimg.com,1284334,proxy_total,,
+watermarkly,Watermarkly,blur faces in photo,https://watermarkly.com/blur-face/,false,desktop_chrome,2026-12-18,jpg,1276822,reduced_copy_sent,on_pick,watermarkly.com,23038,proxy_total,,A 224 x 224 pixel JPEG of the photo. The full photo stayed in the browser.
+watermarkly,Watermarkly,blur faces in photo,https://watermarkly.com/blur-face/,false,emulated_iphone15,2026-12-18,jpg,1276796,reduced_copy_sent,on_pick,watermarkly.com,24051,proxy_total,,A 224 x 224 pixel JPEG of the photo. The full photo stayed in the browser.
+blur-face,Blur Face,blur faces in photo,https://blur-face.com/,false,desktop_chrome,2026-12-18,jpg,1278012,no_upload_observed,,,,,,
+blur-face,Blur Face,blur faces in photo,https://blur-face.com/,false,emulated_iphone15,2026-12-18,jpg,1277155,no_upload_observed,,,,,,
+facepixelizer,Facepixelizer,blur faces in photo,https://www.facepixelizer.com/,false,desktop_chrome,2026-12-18,jpg,1276863,no_upload_observed,,,,,,
+facepixelizer,Facepixelizer,blur faces in photo,https://www.facepixelizer.com/,false,emulated_iphone15,2026-12-18,jpg,1276824,no_upload_observed,,,,,,
+metadata2go,Metadata2Go,remove photo metadata,https://www.metadata2go.com/delete-metadata,false,desktop_chrome,2026-12-18,jpg,1276247,full_file_sent,on_pick,www19.metadata2go.com,1285652,proxy_total,,
+metadata2go,Metadata2Go,remove photo metadata,https://www.metadata2go.com/delete-metadata,false,emulated_iphone15,2026-12-18,jpg,1277225,full_file_sent,on_pick,www19.metadata2go.com,1286629,proxy_total,,
+jimpl,Jimpl,remove photo metadata,https://jimpl.com/,false,desktop_chrome,2026-12-18,jpg,1277179,full_file_sent,on_pick,jimpl.com,1281438,proxy_total,,
+jimpl,Jimpl,remove photo metadata,https://jimpl.com/,false,emulated_iphone15,2026-12-18,jpg,1277435,full_file_sent,on_pick,jimpl.com,1281804,proxy_total,,
+picsio,Pics.io,remove photo metadata,https://pics.io/metadata-remover,false,desktop_chrome,2026-12-18,jpg,1277591,full_file_sent,on_pick,s3.amazonaws.com,1282519,proxy_total,,
+picsio,Pics.io,remove photo metadata,https://pics.io/metadata-remover,false,emulated_iphone15,2026-12-18,jpg,1276512,full_file_sent,on_pick,s3.amazonaws.com,1281490,proxy_total,,
+ezgif,ezgif,remove photo metadata,https://ezgif.com/exif-remover,false,desktop_chrome,2026-12-18,jpg,1277317,no_upload_observed,,,,,,The Local processing box was checked by default.
+ezgif,ezgif,remove photo metadata,https://ezgif.com/exif-remover,false,emulated_iphone15,2026-12-18,jpg,1277034,full_file_sent,on_click,ezgif.com,1299223,proxy_total,,The Local processing box was unchecked by default. About 439 KB of JSON also went to an ad analytics host.
+exifremover,EXIF Remover,remove photo metadata,https://exifremover.com/,false,desktop_chrome,2026-12-18,jpg,1277173,no_upload_observed,,,,,,
+exifremover,EXIF Remover,remove photo metadata,https://exifremover.com/,false,emulated_iphone15,2026-12-18,jpg,1277091,no_upload_observed,,,,,,
+proton,Proton,remove photo metadata,https://proton.me/drive/metadata-remover,false,desktop_chrome,2026-12-18,jpg,1277503,no_upload_observed,,,,,,
+proton,Proton,remove photo metadata,https://proton.me/drive/metadata-remover,false,emulated_iphone15,2026-12-18,jpg,1277218,no_upload_observed,,,,,,
+w3schools,W3Schools,remove photo metadata,https://www.w3schools.com/tools/tool_exif_remover.php,false,desktop_chrome,2026-12-18,jpg,1276618,no_upload_observed,,tn.flashb.id,20577,proxy_total,,A third-party host. We did not check what was sent.
+w3schools,W3Schools,remove photo metadata,https://www.w3schools.com/tools/tool_exif_remover.php,false,emulated_iphone15,2026-12-18,jpg,1277519,no_upload_observed,,,,,,
+nu-meta,NeverUpload,remove photo metadata,https://neverupload.ai/tools/metadata-remover,true,desktop_chrome,2026-12-18,jpg,1276867,no_upload_observed,,,,,,
+nu-meta,NeverUpload,remove photo metadata,https://neverupload.ai/tools/metadata-remover,true,emulated_iphone15,2026-12-18,jpg,1277317,no_upload_observed,,,,,,
+online-convert,Online-Convert,convert MP4 to MP3,https://audio.online-convert.com/convert/mp4-to-mp3,false,desktop_chrome,2026-12-17,mp4,7687194,full_file_sent,on_pick,online-convert.com,7687194,request_body,,Sent in two parts; the size is from the byte ranges.
+online-convert,Online-Convert,convert MP4 to MP3,https://audio.online-convert.com/convert/mp4-to-mp3,false,emulated_iphone15,2026-12-17,mp4,7660044,full_file_sent,on_pick,online-convert.com,,,,The upload started 1.2 seconds after picking the file. We did not record an exact byte count.
+cloudconvert,CloudConvert,convert MP4 to MP3,https://cloudconvert.com/mp4-to-mp3,false,desktop_chrome,2026-12-17,mp4,7687194,full_file_sent,on_click,eu-central.storage.cloudconvert.com,7688829,request_body,,
+cloudconvert,CloudConvert,convert MP4 to MP3,https://cloudconvert.com/mp4-to-mp3,false,emulated_iphone15,2026-12-19,mp4,7727137,full_file_sent,on_click,,7728774,request_body,,We did not record the receiving host.
+convertio,Convertio,convert MP4 to MP3,https://convertio.co/mp4-mp3/,false,desktop_chrome,2026-12-17,mp4,7687194,full_file_sent,on_click,convertio.me,7687511,request_body,,
+convertio,Convertio,convert MP4 to MP3,https://convertio.co/mp4-mp3/,false,emulated_iphone15,2026-12-17,mp4,7660044,full_file_sent,on_click,convertio.me,7660044,page_progress,,
+zamzar,Zamzar,convert MP4 to MP3,https://www.zamzar.com/convert/mp4-to-mp3/,false,desktop_chrome,2026-12-17,mp4,7687194,full_file_sent,on_click,www.zamzar.com,7688455,request_body,,
+zamzar,Zamzar,convert MP4 to MP3,https://www.zamzar.com/convert/mp4-to-mp3/,false,emulated_iphone15,2026-12-17,mp4,7660044,full_file_sent,on_click,www.zamzar.com,7660044,page_progress,,

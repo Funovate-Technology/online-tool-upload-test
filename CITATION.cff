@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it as below."
+type: dataset
+title: "Which Online Tools Upload Your Files? Test data, December 2026"
+authors:
+  - name: "NeverUpload (Funovate Technology)"
+    website: "https://neverupload.ai"
+url: "https://neverupload.ai/blog/which-online-tools-upload-your-files"
+license: CC-BY-4.0
+version: "2026-12"
